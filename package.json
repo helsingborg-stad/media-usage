@@ -1,6 +1,6 @@
 {
     "name": "@helsingborg-stad/media-usage",
-    "version": "3.0.8",
+    "version": "3.0.10",
     "description": "Track the use of attachments across posts, meta and options.",
     "main": "",
     "scripts": {
